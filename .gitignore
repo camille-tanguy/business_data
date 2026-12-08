@@ -6,5 +6,10 @@ __pycache__/
 .env.*
 adapters/
 adapters_long_prompt/
+deberta_classifier/
 **/checkpoint/
 *.safetensors
+*.pt
+*.pth
+*.bin
+/data/test.csv
