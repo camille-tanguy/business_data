@@ -1,0 +1,11 @@
+# Minimum dependency list; exact environment lock still required.
+torch
+transformers
+peft
+accelerate
+numpy
+pandas
+scikit-learn
+scipy
+sentencepiece
+protobuf
