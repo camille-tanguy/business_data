@@ -1,0 +1,32 @@
+{
+  "model": "microsoft/deberta-v3-base",
+  "revision": null,
+  "device": "cpu",
+  "precision": "float32",
+  "seed": 42,
+  "epochs": 5,
+  "patience": 2,
+  "lr": 2e-05,
+  "warmup": 0.1,
+  "micro_batch": 4,
+  "effective_batch": 16,
+  "labels": [
+    "permission",
+    "condition",
+    "limitation"
+  ],
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.3",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.27.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "sentencepiece": "0.2.3"
+  },
+  "split_sha256": {
+    "development_train.csv": "1f4a373ae24d8e2bb6d5d7a071050a445530f0e7ddad5761ef8e9b3698b58f2e",
+    "validation.csv": "d2bf3f553a7535fd0253ff43ae1f85b2956d12d6be874dfeec03e5b6f01f58c2"
+  }
+}
